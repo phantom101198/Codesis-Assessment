@@ -22,7 +22,7 @@ A modern, responsive frontend implementation for a real estate investment platfo
 
     ```bash
     git clone <repository-url>
-    cd Figma
+    cd Lilypads
     ```
 
 2.  **Install dependencies**
